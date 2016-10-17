@@ -27,3 +27,9 @@ and the thai.result.txt is like this:<br>
 ทรัฟเฟิ	0#wrong<br>
 ซื้	0#wrong<br>
 สัญา	0#wrong<br>
+
+We're devoted to multi-languages' nlp solutions.<br> 
+we're working for a free  multi-language keyboard "typany".<br> 
+Right now it has supported the thai language, and we want to do it better.We welcome advice and information of any kind. <br>
+IF you have any question or information, please feel free to contact me, or leave a message here.<br>
+Here is the  keyborad's download URL https://play.google.com/store/apps/details?id=com.typany.ime  <br>
