@@ -11,7 +11,7 @@ make.sh contains the following code<br>
  g++ -g -Wall -gstabs+  test.cpp typedefs.h util.h util.cpp LoadGrammar.cpp Grammar.h  SimpleLR.h SimpleLR.cpp common.h common.cpp GraphStack.h GraphStack.cpp -o test <br>
 run.sh contains the following code<br>
 ./test thai.check.toreview.txt  thai.result.txt lrinfo.txt    <br>
-and the thai.result.txt is like this:
+and the thai.result.txt is like this:<br>
 ดี	1#right<br>
 อาหาร	1#right<br>
 ราชวงศ์	1#right<br>
